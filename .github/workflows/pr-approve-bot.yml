@@ -9,9 +9,6 @@ permissions:
 
 jobs:
   approve-pr:
-    if: |
-      github.event.issue.pull_request &&
-      contains(github.event.comment.body, '/approve')
     runs-on: ubuntu-latest
 
     steps:
